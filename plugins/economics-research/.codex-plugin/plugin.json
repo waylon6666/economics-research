@@ -1,0 +1,27 @@
+{
+  "name": "economics-research",
+  "version": "0.1.0",
+  "description": "Evidence-gated workflows for economics, finance, and management research.",
+  "author": {
+    "name": "waylon6666",
+    "url": "https://github.com/waylon6666"
+  },
+  "homepage": "https://github.com/waylon6666/economics-research",
+  "repository": "https://github.com/waylon6666/economics-research",
+  "license": "MIT",
+  "keywords": ["economics", "empirical-research", "causal-inference", "stata"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "经济学研究",
+    "shortDescription": "以证据门槛推进研究问题、测度、比较、推断与复现。",
+    "longDescription": "面向经济、金融和管理研究的模块化工作流。先区分主张、观测、比较和证据，再进入估计与写作。",
+    "developerName": "waylon6666",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "defaultPrompt": [
+      "将我的研究想法转化为可证伪、可追溯的设计。",
+      "审查这个研究主张究竟需要什么证据。",
+      "根据已有结果判断哪些结论可以写入论文。"
+    ]
+  }
+}

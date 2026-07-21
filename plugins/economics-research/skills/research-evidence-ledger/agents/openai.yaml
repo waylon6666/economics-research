@@ -1,0 +1,4 @@
+interface:
+  display_name: "研究证据账本"
+  short_description: "将每条研究结论严格追溯到数据、脚本、结果和适用边界。"
+  default_prompt: "使用 $research-evidence-ledger 为我的研究建立主张、证据、脚本和边界之间的账本。"

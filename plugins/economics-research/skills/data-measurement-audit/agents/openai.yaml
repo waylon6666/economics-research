@@ -1,0 +1,4 @@
+interface:
+  display_name: "数据与测度审计"
+  short_description: "系统审查数据观察对象、变量测度、匹配与样本选择风险。"
+  default_prompt: "使用 $data-measurement-audit 审计我的数据来源、测度、匹配和样本选择。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stata 面板研究流程"
+  short_description: "系统审计数据、样本、模型与输出的可复现面板实证流程。"
+  default_prompt: "使用 $stata-panel-workflow 为我的面板数据研究制定可审计的 Stata 执行计划。"

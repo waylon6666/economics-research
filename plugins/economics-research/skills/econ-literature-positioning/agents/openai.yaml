@@ -1,0 +1,4 @@
+interface:
+  display_name: "文献与贡献定位"
+  short_description: "建立文献争论、竞争机制与可证伪贡献的经济学研究定位。"
+  default_prompt: "使用 $econ-literature-positioning 定位我的研究问题所处争论，并检验贡献是否可证伪。"

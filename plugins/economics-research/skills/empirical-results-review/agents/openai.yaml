@@ -1,0 +1,4 @@
+interface:
+  display_name: "实证结果审查"
+  short_description: "系统审查机制、异质性、稳健性与实证结论的推断边界。"
+  default_prompt: "使用 $empirical-results-review 审查我的结果真正支持什么，以及不能支持什么。"

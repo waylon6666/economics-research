@@ -1,0 +1,20 @@
+{
+  "name": "economics-research",
+  "interface": {
+    "displayName": "Economics Research"
+  },
+  "plugins": [
+    {
+      "name": "economics-research",
+      "source": {
+        "source": "local",
+        "path": "./plugins/economics-research"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

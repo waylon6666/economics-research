@@ -1,0 +1,4 @@
+interface:
+  display_name: "因果识别审计"
+  short_description: "核验变化来源、处理定义与比较设计是否成立。"
+  default_prompt: "使用 $causal-design-gate 审查我的变化来源、处理定义和因果比较是否可信。"

@@ -1,0 +1,10 @@
+# Research data and machine-specific artifacts are never versioned.
+data/
+outputs/
+*.dta
+*.parquet
+*.csv
+*.xlsx
+*.log
+.env
+__pycache__/
